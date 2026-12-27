@@ -32,7 +32,7 @@ export default async function Home() {
                 <Estrutura />
                 <Convenios />
                 <Noticias news={news} />
-                <NewsletterSection />
+                {/* <NewsletterSection /> */}
                 <Link
                     href="/perguntas-frequentes"
                     className={`

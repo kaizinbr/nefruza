@@ -175,13 +175,13 @@ export default function Footer() {
                             >
                                 Notícias
                             </Link>
-                            <Link
+                            {/* <Link
                                 href="/#newsletter"
                                 rel="noopener noreferrer"
                                 className=" hover:text-nef-300 transition-colors"
                             >
                                 Newsletter
-                            </Link>
+                            </Link> */}
                             <Link
                                 href="/perguntas-frequentes"
                                 rel="noopener noreferrer"

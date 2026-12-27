@@ -77,6 +77,7 @@ export default function RootLayout({
             <head>
                 <ColorSchemeScript />
                 <meta name="apple-mobile-web-app-title" content="Nefruza" />
+                
             </head>
             <body className="min-h-full flex flex-col scroll-smooth">
                 <SmoothScroll>

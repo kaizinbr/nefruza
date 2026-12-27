@@ -41,8 +41,14 @@ export default function PrivacyPolicyContent() {
                 Esta Política de Privacidade explica, de forma clara, como a
                 Nefruza Serviços Nefrológicos Fiúza Chaves Ltda. (“Nefruza”)
                 trata dados pessoais relacionados ao uso deste site e de seus
-                canais digitais. O tratamento observa a Lei nº 13.709/2018 —
-                Lei Geral de Proteção de Dados Pessoais (“LGPD”) — e as demais
+                canais digitais. O tratamento observa a{" "}
+                        <Link
+                            href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+                            target="_blank"
+                            className="font-semibold text-nef-700 underline underline-offset-2 hover:text-nef-900"
+                        >
+                        LGPD (Lei nº 13.709/2018)
+                        </Link> e as demais
                 normas aplicáveis.
             </p>
 
@@ -70,12 +76,11 @@ export default function PrivacyPolicyContent() {
                     encaminhados ao canal de privacidade pelo e-mail{" "}
                     <a href="mailto:recep@nefruza.com.br" className={linkClassName}>
                         recep@nefruza.com.br
-                    </a>
-                    , pela{" "}
+                    </a>{" "}
+                    e pela{" "}
                     <Link href="/contato" className={linkClassName}>
                         página de contato
-                    </Link>{" "}
-                    ou por correspondência ao endereço acima. A Nefruza poderá
+                    </Link>. A Nefruza poderá
                     divulgar neste espaço a identidade e os dados de contato do
                     encarregado pelo tratamento de dados, conforme a estrutura
                     de governança de privacidade adotada e a legislação
@@ -696,7 +701,7 @@ export default function PrivacyPolicyContent() {
             </section>
 
             <p className="border-t border-zinc-200 pt-7 text-sm leading-6 text-zinc-500">
-                Última atualização: 17 de agosto de 2026.
+                Última atualização: 27 de dezembro de 2026.
             </p>
         </>
     );

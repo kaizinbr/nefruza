@@ -74,12 +74,12 @@ export default function FAQ() {
                     </p>
 
                     <div className="flex flex-row flex-wrap gap-4">
-                        <Link href="/codigo-de-etica" className="flex min-h-36 w-full flex-col gap-4 rounded-xl bg-zinc-100 p-5 transition-colors hover:bg-nef-50 sm:w-64">
+                        {/* <Link href="/codigo-de-etica" className="flex min-h-36 w-full flex-col gap-4 rounded-xl bg-zinc-100 p-5 transition-colors hover:bg-nef-50 sm:w-64">
                             <IoDocumentText className="text-4xl text-nef-700" />
                             <span  className="font-bold">
                                 Código de ética para pacientes
                             </span>
-                        </Link>
+                        </Link> */}
                         <Link href="/politica-de-privacidade" className="flex min-h-36 w-full flex-col gap-4 rounded-xl bg-zinc-100 p-5 transition-colors hover:bg-nef-50 sm:w-64">
                             <IoDocumentText className="text-4xl text-nef-700" />
                             <span  className="font-bold">

@@ -252,16 +252,14 @@ export default function ApplicationForm() {
                         disabled={pending}
                     />
                     <span>
-                        Li o aviso e autorizo o tratamento dos meus dados e do
-                        currículo para avaliação e manutenção no banco de
-                        talentos da Nefruza. Posso revogar esta autorização pelo
-                        canal de privacidade, conforme a{" "}
+                        Autorizo o tratamento dos meus dados aqui informados para avaliação, manutenção no banco de
+                        talentos e contato pela Nefruza, de acordo com a{" "}
                         <Link
-                            href="/politica-de-privacidade"
+                            href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
                             target="_blank"
                             className="font-semibold text-nef-700 underline underline-offset-2 hover:text-nef-900"
                         >
-                            Política de Privacidade
+                        LGPD (Lei nº 13.709/2018)
                         </Link>
                         .
                     </span>

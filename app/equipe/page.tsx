@@ -1,5 +1,6 @@
 import TeamCarousel, { TeamMember } from "@/components/equipe/team-carousel";
 import Image from "next/image";
+import Link from "next/link";
 
 const team: TeamMember[] = [
     {
@@ -93,7 +94,7 @@ export default function Equipe() {
                         <div className="grid lg:grid-cols-[1.35fr_1fr] lg:items-stretch">
                             <div className="relative min-h-72 sm:min-h-96 lg:min-h-112">
                                 <Image
-                                    src="/img/equipe/equipe.jpeg"
+                                    src="/img/equipe/pessoal.jpg"
                                     alt="Equipe da Nefruza reunida"
                                     fill
                                     sizes="(min-width: 1024px) 640px, 100vw"
@@ -119,8 +120,41 @@ export default function Equipe() {
                                     São diferentes áreas trabalhando de forma
                                     integrada para tornar a experiência do
                                     tratamento mais próxima e oferecer o suporte
-                                    necessário aos pacientes e seus familiares.
+                                    necessário aos pacientes acompanhantes.
                                 </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="mt-16 overflow-hidden rounded-3xl bg-nef-50 sm:mt-20 lg:mt-24">
+                        <div className="grid lg:grid-cols-[1.35fr_1fr] lg:items-stretch">
+                            <div className="flex flex-col justify-center px-6 py-10 sm:px-10 sm:py-12 lg:px-12">
+                                <span className="text-sm font-bold uppercase tracking-[0.14em] text-nef-600">
+                                    Venha adicionar ao time
+                                </span>
+                                <h2 className="mt-3 font-title text-3xl font-semibold leading-tight text-zinc-900 sm:text-4xl">
+                                    Faça parte da equipe Nefruza
+                                </h2>
+                                <p className="mt-5 leading-7 text-zinc-600">
+                                    Estamos sempre em busca de profissionais
+                                    qualificados e apaixonados pelo cuidado renal
+                                    para se juntar à nossa equipe. Se você é um profissional dedicado e deseja fazer a diferença na vida dos pacientes, venha fazer parte da Nefruza.
+                                </p>
+                                
+                        <Link
+                            href="/trabalhe-conosco"
+                            className="bg-nef-600 text-white font-bold py-3 px-8 rounded-full cursor-pointer hover:bg-nef-600/90 transition-colors w-fit mt-4"
+                        >
+                            Quero fazer parte da equipe
+                        </Link>
+                            </div>
+                            <div className="relative min-h-72 sm:min-h-96 lg:min-h-112">
+                                <Image
+                                    src="/img/equipe/equipe.jpeg"
+                                    alt="Equipe da Nefruza reunida"
+                                    fill
+                                    sizes="(min-width: 1024px) 640px, 100vw"
+                                    className="object-cover"
+                                />
                             </div>
                         </div>
                     </div>

@@ -244,6 +244,19 @@ export const faqItems: FAQItem[] = [
             </p>
         ),
     },
+    {
+        value: "lgpd",
+        question: "Como posso solicitar ou verificar como os dados pessoais são tratados sob a LGPD?",
+        answer: (
+            <p>
+                Para exercer direitos relacionados à LGPD, como acesso, correção, exclusão ou portabilidade de dados, envie um e-mail diretamente para a equipe responsável pelos dados do site em{" "}
+                <Link href="mailto:kaizin@kaizin.work" className={linkClassName}>
+                    kaizin@kaizin.work
+                </Link>
+                .
+            </p>
+        ),
+    },
 ];
 
 export default function FAQAccordion() {

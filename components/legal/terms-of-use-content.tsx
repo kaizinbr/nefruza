@@ -346,9 +346,9 @@ export default function TermsOfUseContent() {
                 <p className={paragraphClassName}>
                     Para esclarecer dúvidas ou comunicar problemas relacionados
                     a estes Termos, envie um e-mail para{" "}
-                    <a href="mailto:recep@nefruza.com.br" className={linkClassName}>
+                    <Link href="mailto:recep@nefruza.com.br" className={linkClassName}>
                         recep@nefruza.com.br
-                    </a>{" "}
+                    </Link>{" "}
                     ou utilize a{" "}
                     <Link href="/contato" className={linkClassName}>
                         página de contato
